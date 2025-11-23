@@ -1,10 +1,9 @@
+
 "use client";
 
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { submitContactForm } from "@/app/actions";
-import { useToast } from "@/hooks/use-toast";
 import { Button } from "@/components/ui/button";
 import {
   Form,
@@ -16,43 +15,35 @@ import {
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { useState } from "react";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
-  email: z.string().email({ message: "Please enter a valid email." }),
   message: z.string().min(10, { message: "Message must be at least 10 characters." }),
 });
 
 type FormValues = z.infer<typeof formSchema>;
 
 export default function ContactForm() {
-  const { toast } = useToast();
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const form = useForm<FormValues>({
     resolver: zodResolver(formSchema),
-    defaultValues: { name: "", email: "", message: "" },
+    defaultValues: { name: "", message: "" },
   });
 
-  const onSubmit = async (data: FormValues) => {
-    const formData = new FormData();
-    Object.entries(data).forEach(([key, value]) => {
-      formData.append(key, value);
-    });
-
-    const result = await submitContactForm(formData);
-
-    if (result.success) {
-      toast({
-        title: "Message Sent!",
-        description: result.message,
-      });
-      form.reset();
-    } else {
-      toast({
-        variant: "destructive",
-        title: "Uh oh! Something went wrong.",
-        description: result.message,
-      });
-    }
+  const onSubmit = (data: FormValues) => {
+    setIsSubmitting(true);
+    const { name, message } = data;
+    const whatsappMessage = `Hi, I'm ${name}. ${message}`;
+    const whatsappUrl = `https://wa.me/919566230756?text=${encodeURIComponent(whatsappMessage)}`;
+    
+    window.open(whatsappUrl, "_blank");
+    
+    // Reset form and submitting state after a short delay
+    setTimeout(() => {
+        form.reset();
+        setIsSubmitting(false);
+    }, 1000);
   };
 
   return (
@@ -73,19 +64,6 @@ export default function ContactForm() {
         />
         <FormField
           control={form.control}
-          name="email"
-          render={({ field }) => (
-            <FormItem>
-              <FormLabel>Email</FormLabel>
-              <FormControl>
-                <Input placeholder="your.email@example.com" {...field} className="bg-input/50" />
-              </FormControl>
-              <FormMessage />
-            </FormItem>
-          )}
-        />
-        <FormField
-          control={form.control}
           name="message"
           render={({ field }) => (
             <FormItem>
@@ -97,8 +75,8 @@ export default function ContactForm() {
             </FormItem>
           )}
         />
-        <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-[0_0_15px_0] shadow-primary/40 hover:shadow-primary/60 transition-shadow duration-300" disabled={form.formState.isSubmitting}>
-          {form.formState.isSubmitting ? "Sending..." : "Send Message"}
+        <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-[0_0_15px_0] shadow-primary/40 hover:shadow-primary/60 transition-shadow duration-300" disabled={isSubmitting}>
+          {isSubmitting ? "Redirecting..." : "Send via WhatsApp"}
         </Button>
       </form>
     </Form>
