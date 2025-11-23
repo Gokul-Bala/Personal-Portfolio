@@ -81,9 +81,9 @@ export const timeline = [
         description: "Translated UI/UX design wireframes to actual code that will produce visual elements of the application. Worked with senior developers to build features."
     },
     {
-        date: "2014 - 2018",
-        title: "Bachelor of Science in Computer Science",
-        company: "University of Technology",
-        description: "Graduated with honors, focusing on software engineering, algorithms, and artificial intelligence. Active member of the coding club."
+        date: "2022 - 2026",
+        title: "B.E Computer Science and Engineering",
+        company: "Rohini College of Engineering and Technology",
+        description: "Currently pursuing a degree in Computer Science and Engineering with a focus on software development and artificial intelligence. Achieved a GPA of 8.2."
     }
 ]
