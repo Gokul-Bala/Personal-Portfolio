@@ -15,7 +15,7 @@ const HeroSection = () => {
         <p className="mt-4 text-xl md:text-2xl text-muted-foreground">
           Full Stack Developer
         </p>
-        <div className="mt-6 h-10 text-lg md:text-xl text-accent font-code">
+        <div className="mt-6 h-10 text-lg md:text-xl text-foreground font-code">
           <TypingAnimation />
         </div>
         <Link href="#projects" passHref>
