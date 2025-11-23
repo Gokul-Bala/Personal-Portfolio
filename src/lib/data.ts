@@ -74,6 +74,14 @@ export const projects = [
     liveLink: "https://space-x-lovat-three.vercel.app/",
     githubLink: "#",
   },
+  {
+    id: "project6",
+    title: "PromoSnap",
+    description: "A web app to generate promotional materials for events and marketing campaigns.",
+    techStack: ["React", "Firebase", "Tailwind CSS"],
+    liveLink: "https://promosnap.netlify.app/",
+    githubLink: "#",
+  },
 ];
 
 export const timeline = [
