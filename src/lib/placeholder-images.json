@@ -1,34 +1,10 @@
 {
   "placeholderImages": [
     {
-      "id": "project1",
-      "description": "Screenshot of a modern web application dashboard.",
-      "imageUrl": "https://images.unsplash.com/photo-1643982102543-bc057db646cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGFzaGJvYXJkJTIwdWl8ZW58MHx8fHwxNzYzNzY2MDg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dashboard ui"
-    },
-    {
-      "id": "project2",
-      "description": "Screenshot of an e-commerce mobile application.",
-      "imageUrl": "https://images.unsplash.com/photo-1514575110897-1253ff7b2ccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzYzNzcyMzg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mobile app"
-    },
-    {
-      "id": "project3",
-      "description": "Abstract visualization of code and data structures.",
-      "imageUrl": "https://images.unsplash.com/photo-1565106430482-8f6e74349ca1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMGNvZGV8ZW58MHx8fHwxNzYzODU0MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "abstract code"
-    },
-    {
       "id": "project4",
       "description": "Modern portfolio website on a laptop screen.",
       "imageUrl": "https://images.unsplash.com/photo-1661956602116-aa6865609028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3J0Zm9saW8lMjB3ZWJzaXRlfGVufDB8fHx8MTc2Mzg2MTc3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "portfolio website"
-    },
-    {
-      "id": "project5",
-      "description": "A 3D rendering of an abstract AI concept.",
-      "imageUrl": "https://images.unsplash.com/photo-1677756119517-756a188d2d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYiUyMGFpfGVufDB8fHx8MTc2MzkzNzY4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "abstract ai"
     },
     {
       "id": "project6",

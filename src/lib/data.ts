@@ -36,43 +36,11 @@ export const skills = [
 
 export const projects = [
   {
-    id: "project1",
-    title: "AI-Powered Analytics Dashboard",
-    description: "A comprehensive dashboard that leverages AI to provide deep insights into user behavior and business metrics. Built with Next.js and a Python backend.",
-    techStack: ["Next.js", "React", "Tailwind CSS", "Recharts", "Python", "Gemini API"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
-    id: "project2",
-    title: "Decentralized E-commerce Platform",
-    description: "A mobile-first e-commerce app built on blockchain technology, enabling secure and transparent transactions between buyers and sellers.",
-    techStack: ["React Native", "Solidity", "Ethers.js", "IPFS", "The Graph"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
-    id: "project3",
-    title: "Real-time Code Collaboration Tool",
-    description: "A web-based platform for developers to collaborate on code in real-time, featuring a shared editor, chat, and project management tools.",
-    techStack: ["React", "Node.js", "WebSocket", "MongoDB", "Docker"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
     id: "project4",
     title: "WebAura Portfolio",
     description: "A sleek, modern portfolio website to showcase projects and skills, built with the latest web technologies for a fast and interactive user experience.",
     techStack: ["Next.js", "React", "Tailwind CSS", "Three.js"],
     liveLink: "https://web-aura-phi.vercel.app/",
-    githubLink: "#",
-  },
-  {
-    id: "project5",
-    title: "AuraX",
-    description: "An AI-powered platform for generating and managing digital experiences with a focus on 3D and interactive content.",
-    techStack: ["Next.js", "Genkit", "Three.js", "Firebase"],
-    liveLink: "#",
     githubLink: "#",
   },
   {
