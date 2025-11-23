@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 md:px-6 text-center text-muted-foreground">
         <p>
           &copy; {new Date().getFullYear()}{" "}
-          <Link href="https://web-aura-phi.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+          <Link href="https://web-aura-phi.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-white no-underline hover:text-primary">
             WebAura
           </Link>
           . All rights reserved.
