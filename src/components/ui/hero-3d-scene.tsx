@@ -45,16 +45,8 @@ const Hero3DScene = () => {
 
 
     // Lights
-    const ambientLight = new THREE.AmbientLight(0xffffff, 0.2);
+    const ambientLight = new THREE.AmbientLight(0xffffff, 1.5);
     scene.add(ambientLight);
-
-    const pointLight1 = new THREE.PointLight(0x13E2F1, 2, 10);
-    pointLight1.position.set(5, 5, 5);
-    scene.add(pointLight1);
-    
-    const pointLight2 = new THREE.PointLight(0xFF69B4, 2, 10);
-    pointLight2.position.set(-5, -5, 5);
-    scene.add(pointLight2);
     
     const directionalLight = new THREE.DirectionalLight(0xffffff, 1);
     directionalLight.position.set(0, 1, 1);

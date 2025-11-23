@@ -12,7 +12,7 @@ const Header = () => {
     <header className="sticky top-0 z-50 w-full bg-background/80 backdrop-blur-sm">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex h-20 items-center justify-between">
-          <Link href="/" className="text-2xl font-bold text-glow">
+          <Link href="/" className="text-2xl font-bold">
             Gokul Bala S
           </Link>
           <nav className="hidden md:flex gap-6">
@@ -20,7 +20,7 @@ const Header = () => {
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:text-glow"
+                className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
               >
                 {item.name}
               </Link>
