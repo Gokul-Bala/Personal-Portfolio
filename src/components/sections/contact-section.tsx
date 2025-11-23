@@ -1,11 +1,11 @@
-import { Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { Github, Linkedin, Instagram, Mail } from "lucide-react";
 import ContactForm from "@/components/ui/contact-form";
 import { Button } from "@/components/ui/button";
 
 const socialLinks = [
   { icon: Github, href: "https://github.com/Gokul-Bala", name: "GitHub" },
   { icon: Linkedin, href: "#", name: "LinkedIn" },
-  { icon: Twitter, href: "#", name: "Twitter" },
+  { icon: Instagram, href: "https://www.instagram.com/goku_x.9?igsh=MWt1ZWg2dmJmanBmeQ==", name: "Instagram" },
 ];
 
 const ContactSection = () => {
