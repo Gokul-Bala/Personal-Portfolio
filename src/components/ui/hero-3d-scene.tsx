@@ -27,7 +27,7 @@ const Hero3DScene = () => {
     // Geometry
     const geometry = new THREE.IcosahedronGeometry(2, 0);
     const material = new THREE.MeshStandardMaterial({
-      color: 0x9400D3, // primary color
+      color: 0x6f42c1, // primary color
       roughness: 0.1,
       metalness: 0.9,
     });
@@ -36,8 +36,8 @@ const Hero3DScene = () => {
     
     // Add smaller orbiting spheres
     const sphereGeometry = new THREE.SphereGeometry(0.15, 32, 32);
-    const sphereMaterial1 = new THREE.MeshStandardMaterial({ color: 0x13E2F1, metalness: 0.7, roughness: 0.2 }); // accent blue
-    const sphereMaterial2 = new THREE.MeshStandardMaterial({ color: 0xFF69B4, metalness: 0.7, roughness: 0.2 }); // accent pink
+    const sphereMaterial1 = new THREE.MeshStandardMaterial({ color: 0x6f42c1, metalness: 0.7, roughness: 0.2 }); // accent purple
+    const sphereMaterial2 = new THREE.MeshStandardMaterial({ color: 0x8a63d2, metalness: 0.7, roughness: 0.2 }); // lighter purple
     const sphere1 = new THREE.Mesh(sphereGeometry, sphereMaterial1);
     const sphere2 = new THREE.Mesh(sphereGeometry, sphereMaterial2);
     scene.add(sphere1);
