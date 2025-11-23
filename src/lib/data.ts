@@ -37,7 +37,7 @@ export const skills = [
 export const projects = [
   {
     id: "project4",
-    title: "WebAura Portfolio",
+    title: "WebAura",
     description: "A sleek, modern portfolio website to showcase projects and skills, built with the latest web technologies for a fast and interactive user experience.",
     techStack: ["Next.js", "React", "Tailwind CSS", "Three.js"],
     liveLink: "https://web-aura-phi.vercel.app/",
