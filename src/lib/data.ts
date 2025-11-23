@@ -1,3 +1,4 @@
+
 import { Code, Database, Globe, Layers, LucideIcon, Rocket, Server } from "lucide-react";
 
 export const skills = [
@@ -68,10 +69,10 @@ export const projects = [
   },
   {
     id: "project5",
-    title: "3D Solar System",
-    description: "An interactive 3D model of the solar system, built with Three.js and React, showcasing planetary orbits and information.",
-    techStack: ["React", "Three.js", "Tailwind CSS"],
-    liveLink: "https://space-x-lovat-three.vercel.app/",
+    title: "AuraX",
+    description: "An AI-powered platform for generating and managing digital experiences with a focus on 3D and interactive content.",
+    techStack: ["Next.js", "Genkit", "Three.js", "Firebase"],
+    liveLink: "#",
     githubLink: "#",
   },
   {

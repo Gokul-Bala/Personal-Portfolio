@@ -26,9 +26,9 @@
     },
     {
       "id": "project5",
-      "description": "A 3D rendering of the solar system.",
-      "imageUrl": "https://images.unsplash.com/photo-1614726353383-f5fb7454c760?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2xhciUyMHN5c3RlbXxlbnwwfHx8fDE3NjM4NjI0MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "solar system"
+      "description": "A 3D rendering of an abstract AI concept.",
+      "imageUrl": "https://images.unsplash.com/photo-1677756119517-756a188d2d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYiUyMGFpfGVufDB8fHx8MTc2MzkzNzY4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract ai"
     },
     {
       "id": "project6",
