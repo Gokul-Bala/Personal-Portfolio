@@ -44,6 +44,14 @@ export const projects = [
     githubLink: "#",
   },
   {
+    id: "project5",
+    title: "AuraX",
+    description: "A cutting-edge platform for real-time data visualization and analytics, leveraging AI to provide deep insights.",
+    techStack: ["Next.js", "TypeScript", "GraphQL", "D3.js"],
+    liveLink: "#",
+    githubLink: "#",
+  },
+  {
     id: "project6",
     title: "PromoSnap",
     description: "A web app to generate promotional materials for events and marketing campaigns.",
