@@ -66,7 +66,13 @@ export const timeline = [
         date: "05/2025 – 06/2025",
         title: "Full Stack Developer - Intern",
         company: "8Queens Software and Technologies, Chennai, Tamilnadu",
-        description: "Designed and developed web application modules using Vite, ReactJs, TailwindCSS, and modern frontend practices. Worked on backend components using FireBase, contributing to API development and server-side logic. Integrated RESTful APIs and worked with FireBase for handling data operations. Collaborated with senior developers on real-time client projects, following agile and version-control workflows using Git. Assisted in debugging, testing, and optimizing application performance for smoother user experience. Gained strong hands-on exposure to full stack development and real-world software engineering standards."
+        description: "Designed and developed web application modules using Vite, ReactJs, TailwindCSS, and modern frontend practices. Worked on backend components using FireBase, contributing to API development and server-side logic. Integrated RESTful APIs and worked with FireBase for handling data operations. Collaborated with developers on real-time client projects, following agile and version-control workflows using Git. Assisted in debugging, testing, and optimizing application performance for smoother user experience. Gained strong hands-on exposure to full stack development and real-world software engineering standards."
+    },
+    {
+        date: "12/2024 – 01/2025",
+        title: "Full Stack Developer - Intern",
+        company: "AK INFOPARK, Nagercoil, Tamil Nadu",
+        description: "Developed responsive web pages using HTML, CSS, JavaScript, ReactJs and modern UI practices.Assisted in backend development using Node.js and built RESTful APIs.Worked with MySQL / MongoDB for database queries, data handling, and optimization.Collaborated with the team using Git and agile development practices to deliver project modules on time. Performed testing, debugging, and performance improvements to enhance application quality.Gained hands-on experience across the full software development lifecycle."
     },
     {
         date: "2022 - 2026",
