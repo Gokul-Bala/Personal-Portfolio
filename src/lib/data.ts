@@ -60,10 +60,18 @@ export const projects = [
   },
   {
     id: "project4",
-    title: "WebAura Portfolio",
+    title: "Gokul Bala S Portfolio",
     description: "A sleek, modern portfolio website to showcase projects and skills, built with the latest web technologies for a fast and interactive user experience.",
-    techStack: ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
+    techStack: ["Next.js", "React", "Tailwind CSS", "Three.js"],
     liveLink: "https://web-aura-phi.vercel.app/",
+    githubLink: "#",
+  },
+  {
+    id: "project5",
+    title: "3D Solar System",
+    description: "An interactive 3D model of the solar system, built with Three.js and React, showcasing planetary orbits and information.",
+    techStack: ["React", "Three.js", "Tailwind CSS"],
+    liveLink: "https://space-x-lovat-three.vercel.app/",
     githubLink: "#",
   },
 ];
