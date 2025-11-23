@@ -1,12 +1,16 @@
+
 "use server";
 
 import { z } from "zod";
+import { Resend } from "resend";
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
   email: z.string().email("Invalid email address."),
   message: z.string().min(10, "Message must be at least 10 characters."),
 });
+
+const resend = new Resend(process.env.RESEND_API_KEY);
 
 export async function submitContactForm(formData: FormData) {
   const parsed = contactSchema.safeParse({
@@ -23,12 +27,38 @@ export async function submitContactForm(formData: FormData) {
     };
   }
 
-  // Here you would typically send an email, save to a database, etc.
-  // For this example, we'll just log it.
-  console.log("Form submitted successfully:", parsed.data);
+  const { name, email, message } = parsed.data;
 
-  return {
-    success: true,
-    message: "Thank you for your message! I'll get back to you soon.",
-  };
+  try {
+    if (!process.env.RESEND_API_KEY) {
+      console.log("Resend API key is not set. Skipping email sending. Form data:", parsed.data);
+      return {
+        success: true,
+        message: "Thank you for your message! I'll get back to you soon. (Email sending is currently disabled).",
+      };
+    }
+
+    await resend.emails.send({
+      from: "WebAura Contact Form <onboarding@resend.dev>",
+      to: "Gokulradan003@gmail.com",
+      subject: `New message from ${name}`,
+      reply_to: email,
+      html: `<p>You have a new message from your portfolio contact form.</p>
+             <p><strong>Name:</strong> ${name}</p>
+             <p><strong>Email:</strong> ${email}</p>
+             <p><strong>Message:</strong></p>
+             <p>${message}</p>`,
+    });
+
+    return {
+      success: true,
+      message: "Thank you for your message! I'll get back to you soon.",
+    };
+  } catch (error) {
+    console.error("Error sending email:", error);
+    return {
+      success: false,
+      message: "Sorry, something went wrong while sending your message. Please try again later.",
+    };
+  }
 }
