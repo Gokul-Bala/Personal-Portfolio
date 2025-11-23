@@ -25,17 +25,17 @@ const Hero3DScene = () => {
     currentMount.appendChild(renderer.domElement);
 
     // Geometry
-    const geometry = new THREE.TorusKnotGeometry(1.5, 0.3, 100, 16);
+    const geometry = new THREE.IcosahedronGeometry(2, 0);
     const material = new THREE.MeshStandardMaterial({
       color: 0x9400D3, // primary color
-      roughness: 0.3,
-      metalness: 0.8,
+      roughness: 0.1,
+      metalness: 0.9,
     });
-    const torusKnot = new THREE.Mesh(geometry, material);
-    scene.add(torusKnot);
+    const icosahedron = new THREE.Mesh(geometry, material);
+    scene.add(icosahedron);
     
     // Add smaller orbiting spheres
-    const sphereGeometry = new THREE.SphereGeometry(0.2, 32, 32);
+    const sphereGeometry = new THREE.SphereGeometry(0.15, 32, 32);
     const sphereMaterial1 = new THREE.MeshStandardMaterial({ color: 0x13E2F1, metalness: 0.7, roughness: 0.2 }); // accent blue
     const sphereMaterial2 = new THREE.MeshStandardMaterial({ color: 0xFF69B4, metalness: 0.7, roughness: 0.2 }); // accent pink
     const sphere1 = new THREE.Mesh(sphereGeometry, sphereMaterial1);
@@ -48,8 +48,8 @@ const Hero3DScene = () => {
     const ambientLight = new THREE.AmbientLight(0xffffff, 1.5);
     scene.add(ambientLight);
     
-    const directionalLight = new THREE.DirectionalLight(0xffffff, 1);
-    directionalLight.position.set(0, 1, 1);
+    const directionalLight = new THREE.DirectionalLight(0xffffff, 2);
+    directionalLight.position.set(1, 1, 1);
     scene.add(directionalLight);
 
     // Handle mouse move
@@ -64,8 +64,8 @@ const Hero3DScene = () => {
     const animate = () => {
       requestAnimationFrame(animate);
 
-      torusKnot.rotation.x += 0.001;
-      torusKnot.rotation.y += 0.005;
+      icosahedron.rotation.x += 0.003;
+      icosahedron.rotation.y += 0.003;
 
       const time = Date.now() * 0.0005;
       sphere1.position.x = Math.cos(time) * 3;
