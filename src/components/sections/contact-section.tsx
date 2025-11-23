@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 const socialLinks = [
   { icon: Github, href: "https://github.com/Gokul-Bala", name: "GitHub" },
-  { icon: Linkedin, href: "#", name: "LinkedIn" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/gokul-bala-937011214/", name: "LinkedIn" },
   { icon: Instagram, href: "https://www.instagram.com/goku_x.9?igsh=MWt1ZWg2dmJmanBmeQ==", name: "Instagram" },
 ];
 
