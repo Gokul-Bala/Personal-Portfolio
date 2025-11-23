@@ -2,6 +2,7 @@ import Hero3DScene from "@/components/ui/hero-3d-scene";
 import TypingAnimation from "@/components/ui/typing-animation";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import { MoveRight } from "lucide-react";
 
 const HeroSection = () => {
   return (
@@ -20,6 +21,7 @@ const HeroSection = () => {
         <Link href="#projects" passHref>
            <Button variant="outline" className="mt-8 group bg-transparent border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300">
               View
+              <MoveRight className="transition-transform duration-300 group-hover:translate-x-1" />
            </Button>
         </Link>
       </div>
