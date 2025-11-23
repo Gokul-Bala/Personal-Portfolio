@@ -1,7 +1,6 @@
 import Hero3DScene from "@/components/ui/hero-3d-scene";
 import TypingAnimation from "@/components/ui/typing-animation";
 import { Button } from "@/components/ui/button";
-import { ArrowDown } from "lucide-react";
 import Link from "next/link";
 
 const HeroSection = () => {
@@ -20,8 +19,7 @@ const HeroSection = () => {
         </div>
         <Link href="#projects" passHref>
            <Button variant="outline" className="mt-8 group bg-transparent border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300">
-              View My Work
-             <ArrowDown className="ml-2 h-4 w-4 group-hover:translate-y-1 transition-transform" />
+              View
            </Button>
         </Link>
       </div>
