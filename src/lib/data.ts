@@ -60,7 +60,7 @@ export const projects = [
   },
   {
     id: "project4",
-    title: "Gokul Bala S Portfolio",
+    title: "WebAura Portfolio",
     description: "A sleek, modern portfolio website to showcase projects and skills, built with the latest web technologies for a fast and interactive user experience.",
     techStack: ["Next.js", "React", "Tailwind CSS", "Three.js"],
     liveLink: "https://web-aura-phi.vercel.app/",

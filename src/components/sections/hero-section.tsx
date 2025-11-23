@@ -10,7 +10,7 @@ const HeroSection = () => {
       <Hero3DScene />
       <div className="relative z-10 flex flex-col items-center p-4">
         <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold font-headline">
-          Gokul Bala S
+          WebAura
         </h1>
         <p className="mt-4 text-xl md:text-2xl text-muted-foreground">
           Full Stack Developer

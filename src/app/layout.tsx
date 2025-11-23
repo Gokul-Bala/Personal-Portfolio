@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Gokul Bala S Portfolio',
+  title: 'WebAura',
   description: 'A futuristic portfolio for a full stack developer.',
 };
 
