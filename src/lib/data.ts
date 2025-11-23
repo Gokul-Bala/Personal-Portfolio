@@ -63,6 +63,12 @@ export const projects = [
 
 export const timeline = [
     {
+        date: "05/2025 – 06/2025",
+        title: "Full Stack Developer - Intern",
+        company: "8Queens Software and Technologies, Chennai, Tamilnadu",
+        description: "Designed and developed web application modules using Vite, ReactJs, TailwindCSS, and modern frontend practices. Worked on backend components using FireBase, contributing to API development and server-side logic. Integrated RESTful APIs and worked with FireBase for handling data operations. Collaborated with senior developers on real-time client projects, following agile and version-control workflows using Git. Assisted in debugging, testing, and optimizing application performance for smoother user experience. Gained strong hands-on exposure to full stack development and real-world software engineering standards."
+    },
+    {
         date: "2021 - Present",
         title: "Senior Full Stack Developer",
         company: "Innovatech Solutions",
@@ -83,7 +89,7 @@ export const timeline = [
     {
         date: "2022 - 2026",
         title: "B.E Computer Science and Engineering",
-        company: "Rohini College of Engineering and Technology",
+        company: "Rohini College of Engineering and Technology, Kanniya Kumari, Tamilnadu",
         description: "Currently pursuing a degree in Computer Science and Engineering with a focus on software development and artificial intelligence. Achieved a GPA of 8.2."
     }
 ]
