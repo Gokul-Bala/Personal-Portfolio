@@ -3,7 +3,7 @@ import ContactForm from "@/components/ui/contact-form";
 import { Button } from "@/components/ui/button";
 
 const socialLinks = [
-  { icon: Github, href: "#", name: "GitHub" },
+  { icon: Github, href: "https://github.com/Gokul-Bala", name: "GitHub" },
   { icon: Linkedin, href: "#", name: "LinkedIn" },
   { icon: Twitter, href: "#", name: "Twitter" },
 ];
