@@ -70,19 +70,19 @@ export const timeline = [
     },
     {
         date: "2021 - Present",
-        title: "Senior Full Stack Developer",
+        title: "Full Stack Developer",
         company: "Innovatech Solutions",
-        description: "Leading development of scalable web applications using MERN stack and AI integrations. Mentoring junior developers and driving architectural decisions."
+        description: "Leading development of scalable web applications using MERN stack and AI integrations. Mentoring other developers and driving architectural decisions."
     },
     {
         date: "2019 - 2021",
-        title: "Mid-level Software Engineer",
+        title: "Software Engineer",
         company: "CodeCrafters Inc.",
         description: "Developed and maintained client-side and server-side logic for various projects. Specialized in building responsive UIs with React and robust APIs with Node.js."
     },
     {
         date: "2018 - 2019",
-        title: "Junior Frontend Developer",
+        title: "Frontend Developer",
         company: "Web Wizards Agency",
         description: "Translated UI/UX design wireframes to actual code that will produce visual elements of the application. Worked with senior developers to build features."
     },
