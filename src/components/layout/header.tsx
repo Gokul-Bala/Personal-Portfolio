@@ -13,7 +13,7 @@ const Header = () => {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex h-20 items-center justify-between">
           <Link href="/" className="text-2xl font-bold text-glow">
-            WebAura
+            Gokul Bala S
           </Link>
           <nav className="hidden md:flex gap-6">
             {navItems.map((item) => (
