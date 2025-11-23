@@ -19,7 +19,7 @@ const HeroSection = () => {
           <TypingAnimation />
         </div>
         <Link href="#projects" passHref>
-           <Button variant="outline" className="mt-8 group bg-transparent border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300">
+           <Button variant="outline" className="mt-8 group bg-transparent border-white text-white hover:bg-white hover:text-background transition-all duration-300">
               View
               <MoveRight className="transition-transform duration-300 group-hover:translate-x-1" />
            </Button>
