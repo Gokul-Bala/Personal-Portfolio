@@ -10,8 +10,6 @@ const contactSchema = z.object({
   message: z.string().min(10, "Message must be at least 10 characters."),
 });
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function submitContactForm(formData: FormData) {
   const parsed = contactSchema.safeParse({
     name: formData.get("name"),
@@ -30,7 +28,8 @@ export async function submitContactForm(formData: FormData) {
   const { name, email, message } = parsed.data;
 
   try {
-    if (!process.env.RESEND_API_KEY) {
+    const apiKey = process.env.RESEND_API_KEY;
+    if (!apiKey) {
       console.log("Resend API key is not set. Skipping email sending. Form data:", parsed.data);
       return {
         success: true,
@@ -38,6 +37,7 @@ export async function submitContactForm(formData: FormData) {
       };
     }
 
+    const resend = new Resend(apiKey);
     await resend.emails.send({
       from: "WebAura Contact Form <onboarding@resend.dev>",
       to: "Gokulradan003@gmail.com",
