@@ -69,24 +69,6 @@ export const timeline = [
         description: "Designed and developed web application modules using Vite, ReactJs, TailwindCSS, and modern frontend practices. Worked on backend components using FireBase, contributing to API development and server-side logic. Integrated RESTful APIs and worked with FireBase for handling data operations. Collaborated with senior developers on real-time client projects, following agile and version-control workflows using Git. Assisted in debugging, testing, and optimizing application performance for smoother user experience. Gained strong hands-on exposure to full stack development and real-world software engineering standards."
     },
     {
-        date: "2021 - Present",
-        title: "Full Stack Developer",
-        company: "Innovatech Solutions",
-        description: "Leading development of scalable web applications using MERN stack and AI integrations. Mentoring other developers and driving architectural decisions."
-    },
-    {
-        date: "2019 - 2021",
-        title: "Software Engineer",
-        company: "CodeCrafters Inc.",
-        description: "Developed and maintained client-side and server-side logic for various projects. Specialized in building responsive UIs with React and robust APIs with Node.js."
-    },
-    {
-        date: "2018 - 2019",
-        title: "Frontend Developer",
-        company: "Web Wizards Agency",
-        description: "Translated UI/UX design wireframes to actual code that will produce visual elements of the application. Worked with senior developers to build features."
-    },
-    {
         date: "2022 - 2026",
         title: "B.E Computer Science and Engineering",
         company: "Rohini College of Engineering and Technology, Kanniya Kumari, Tamilnadu",
